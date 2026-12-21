@@ -1,0 +1,9 @@
+[theme]
+primaryColor = "#00FF66"          # Warna hijau neon untuk tombol & slider aktif
+backgroundColor = "#0A0E17"       # Warna background utama (Deep Dark Blue)
+secondaryBackgroundColor = "#161F30" # Warna sidebar dan kartu/container
+textColor = "#FFFFFF"             # Warna teks utama putih bersih
+font = "sans serif"
+
+[browser]
+gatherUsageStats = false
